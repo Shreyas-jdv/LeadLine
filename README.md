@@ -2,6 +2,8 @@
 
 *Title Generation - a headline composed from a paragraph's own words, using extractive NLP.*
 
+**Live demo:** https://leadline-pink.vercel.app - try it in the browser, no install needed.
+
 **Problem:** Writers, students and developers draft paragraphs long before they have a headline for them, and a good title is slow to find by hand. This project turns a paragraph into a shortlist of honest, extractive titles in milliseconds, with no model download, no API key and no internet connection.
 
 ## What it does
